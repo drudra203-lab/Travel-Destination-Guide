@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel Destination Guide</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Lato:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="header-inner">
+        <p class="header-label">✈ World Travel</p>
+        <h1>Travel Destination Guide</h1>
+        <p class="header-sub">
+          Explore some of the most beautiful destinations around the world.
+          Discover culture, food, history, and breathtaking landmarks.
+        </p>
+      </div>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+      <div class="nav-inner">
+        <button><a href="#paris">Paris</a></button>
+        <button><a href="#kyoto">Kyoto</a></button>
+        <button><a href="#newyork">New York City</a></button>
+        <button><a href="#delhi">Delhi</a></button>
+        <button><a href="#sydney">Sydney</a></button>
+        <button><a href="#contact">Contact</a></button>
+      </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main>
+      <!-- PARIS -->
+      <section id="paris">
+        <article>
+          <h2>
+            <img
+              src="Travel/France flag.png"
+              alt="France flag"
+              class="flag-icon"
+            />
+            Paris, France
+          </h2>
+          <p>
+            Paris is known as the city of love, fashion, and art. Visitors enjoy
+            the Eiffel Tower, museums, cafés, and cruises along the Seine River.
+          </p>
+          <div class="media-row">
+            <img
+              src="Travel/Tour_Eiffel.jpg"
+              alt="Eiffel Tower in Paris"
+              width="300"
+            />
+            <div class="map-wrap">
+              <h3>Location:</h3>
+              <iframe
+                src="https://maps.google.com/maps?q=Paris&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                width="300"
+                height="200"
+              ></iframe>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- KYOTO -->
+      <section id="kyoto">
+        <article>
+          <h2>
+            <img
+              src="Travel/Japan flag.png"
+              alt="Japan flag"
+              class="flag-icon"
+            />
+            Kyoto, Japan
+          </h2>
+          <p>
+            Kyoto is famous for traditional temples, cherry blossoms, and
+            historic Japanese culture. It offers peaceful gardens and stunning
+            shrines.
+          </p>
+          <div class="media-row">
+            <img
+              src="Travel/Golden Pavilion.jpg"
+              alt="Golden Pavilion in Kyoto"
+              width="300"
+            />
+            <div class="map-wrap">
+              <h3>Location:</h3>
+              <iframe
+                src="https://maps.google.com/maps?q=Kyoto&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                width="300"
+                height="200"
+              ></iframe>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- NEW YORK -->
+      <section id="newyork">
+        <article>
+          <h2>
+            <img src="Travel/USA flag.png" alt="USA flag" class="flag-icon" />
+            New York City, USA
+          </h2>
+          <p>
+            New York City is a vibrant metropolis known for Times Square,
+            Central Park, Broadway shows, and iconic skyscrapers.
+          </p>
+          <div class="media-row">
+            <img
+              src="Travel/New York City.jpg"
+              alt="New York City skyline"
+              width="300"
+            />
+            <div class="map-wrap">
+              <h3>Location:</h3>
+              <iframe
+                src="https://maps.google.com/maps?q=New%20York%20City&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                width="300"
+                height="200"
+              ></iframe>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- DELHI -->
+      <section id="delhi">
+        <article>
+          <h2>
+            <img
+              src="Travel/India Flag.png"
+              alt="India flag"
+              class="flag-icon"
+            />
+            Delhi, India
+          </h2>
+          <p>
+            Delhi blends ancient history with modern life. Explore Red Fort,
+            India Gate, and vibrant street markets.
+          </p>
+          <div class="media-row">
+            <img
+              src="Travel/India Gate.jpg"
+              alt="India Gate in Delhi"
+              width="300"
+            />
+            <div class="map-wrap">
+              <h3>Location:</h3>
+              <iframe
+                src="https://maps.google.com/maps?q=Delhi&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                width="300"
+                height="200"
+              ></iframe>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- SYDNEY -->
+      <section id="sydney">
+        <article>
+          <h2>
+            <img
+              src="Travel/Aus. flag.png"
+              alt="Australia flag"
+              class="flag-icon"
+            />
+            Sydney, Australia
+          </h2>
+          <p>
+            Sydney is famous for its Opera House, Harbour Bridge, and beautiful
+            beaches offering amazing coastal views.
+          </p>
+          <div class="media-row">
+            <img
+              src="Travel/Opera House.jpg"
+              alt="Sydney Opera House"
+              width="300"
+            />
+            <div class="map-wrap">
+              <h3>Location:</h3>
+              <iframe
+                src="https://maps.google.com/maps?q=Sydney&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                width="300"
+                height="200"
+              ></iframe>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+      <div class="contact-inner">
+        <h2>Contact</h2>
+        <form>
+          <label>Name:</label>
+          <input type="text" placeholder="Your name" required />
+
+          <label>Email:</label>
+          <input type="email" placeholder="your@email.com" required />
+
+          <label>Message:</label>
+          <textarea
+            rows="5"
+            placeholder="Write your message..."
+            required
+          ></textarea>
+
+          <button type="submit">Send Message ✈</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>&#169; 2026 Travel Destination Guide | Created by Rudra</p>
+    </footer>
+  </body>
+</html>
